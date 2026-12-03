@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hafeelu Rahman | Mechanical Engineering Portfolio</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{background:#0b1120;color:#f8fafc;font-family:Arial,sans-serif;line-height:1.7}
+header{background:#111c30;padding:17px 7%;position:sticky;top:0;z-index:10}
+nav{display:flex;justify-content:space-between;align-items:center}
+.brand{font-size:24px;font-weight:800}.cyan{color:#22d3ee}
+nav ul{display:flex;gap:22px;list-style:none}
+nav a{color:#dbeafe;text-decoration:none;font-size:14px}
+nav a:hover{color:#22d3ee}
+.menu{display:none;background:none;border:0;color:white;font-size:25px;cursor:pointer}
+.hero{min-height:78vh;padding:100px 10%;display:flex;align-items:center;background:radial-gradient(ellipse at 85% 40%,#164e63 0,transparent 45%),linear-gradient(120deg,#0b1120,#13243e)}
+.tag{font-size:12px;letter-spacing:3px;color:#22d3ee;font-weight:bold}
+h1{font-size:clamp(36px,6vw,58px);line-height:1.15;margin:18px 0}
+.hero h2{font-size:clamp(20px,3vw,27px);color:#22d3ee;margin-bottom:14px}
+p{color:#b8c7d9;line-height:1.8}
+.hero p{max-width:620px}
+.btn{display:inline-block;background:#22d3ee;color:#07111f;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:bold;margin:22px 10px 0 0;border:1px solid #22d3ee}
+.btn.secondary{background:transparent;color:white}
+section.content{padding:75px 10%;scroll-margin-top:75px}
+.heading{text-align:center;color:#22d3ee;font-size:32px;margin-bottom:28px}
+.center{text-align:center;max-width:760px;margin:auto}
+.dark{background:#111c30}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.skill,.edu{background:#172941;border:1px solid #29415e;padding:24px;border-radius:10px;text-align:center;transition:.25s}
+.skill:hover{transform:translateY(-5px);border-color:#22d3ee}
+.edu{max-width:650px;margin:auto;text-align:left}
+.edu h3{margin:8px 0}
+.contact{text-align:center}
+footer{text-align:center;padding:22px;background:#070d18;color:#91a2b8;font-size:13px}
+@media(max-width:700px){
+ nav ul{display:none;position:absolute;top:65px;left:0;right:0;background:#111c30;padding:22px;flex-direction:column}
+ nav ul.open{display:flex}.menu{display:block}
+ .hero{min-height:70vh;padding:75px 8%}
+ section.content{padding:58px 8%}
+ .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:390px){.skills{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<nav>
+  <div class="brand">Hafeelu<span class="cyan">.</span></div>
+  <button class="menu" id="menuButton" aria-label="Open navigation">☰</button>
+  <ul id="navLinks">
+    <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div>
+  <div class="tag">MECHANICAL ENGINEERING · FRESHER</div>
+  <h1>Hello, I'm<br><span class="cyan">Hafeelu Rahman</span></h1>
+  <h2>Diploma in Mechanical Engineering</h2>
+  <p>Passionate about CAD design, manufacturing, CNC operations and modern engineering technology. Ready to learn, grow and contribute to the engineering industry.</p>
+  <a class="btn" href="#contact">Contact Me ↗</a>
+  <a class="btn secondary" href="#about">Explore More</a>
+  <p style="margin-top:30px;font-size:13px">KERALA, INDIA &nbsp; · &nbsp; DIPLOMA COMPLETION: 2026</p>
+ </div>
+</section>
+
+<section class="content" id="about">
+ <h2 class="heading">About Me</h2>
+ <p class="center">I am a Diploma in Mechanical Engineering fresher from Kerala, completing my diploma in 2026. I am interested in mechanical design, manufacturing processes and modern engineering technologies. I am eager to apply my technical knowledge, improve my practical skills and build a successful career.</p>
+</section>
+
+<section class="content dark" id="skills">
+ <h2 class="heading">Technical Skills</h2>
+ <div class="skills">
+  <div class="skill">⚙️<br><strong>AutoCAD</strong></div>
+  <div class="skill">🔧<br><strong>Machine Shop</strong></div>
+  <div class="skill">🏭<br><strong>CNC Operations</strong></div>
+  <div class="skill">🖨️<br><strong>3D Printing</strong></div>
+  <div class="skill">📐<br><strong>Mechanical Drawing</strong></div>
+  <div class="skill">⚙️<br><strong>Manufacturing Basics</strong></div>
+ </div>
+</section>
+
+<section class="content" id="education">
+ <h2 class="heading">Education</h2>
+ <div class="edu">
+  <span class="cyan"><strong>2026</strong></span>
+  <h3>Diploma in Mechanical Engineering</h3>
+  <p>Kerala, India</p>
+ </div>
+</section>
+
+<section class="content dark">
+ <h2 class="heading">Career Objective</h2>
+ <p class="center">To begin my career in the mechanical engineering field where I can apply my technical knowledge, develop hands-on skills and contribute to organizational growth while continuously learning.</p>
+</section>
+
+<section class="content contact" id="contact">
+ <h2 class="heading">Let's Connect</h2>
+ <p>Phone: <a href="tel:9037791085" style="color:#22d3ee">9037791085</a></p>
+ <p>Email: <a href="mailto:hafeelurahman26@gmail.com" style="color:#22d3ee">hafeelurahman26@gmail.com</a></p>
+ <p>Location: Kerala, India</p>
+ <a class="btn" href="mailto:hafeelurahman26@gmail.com">✉ Send Email</a>
+</section>
+</main>
+
+<footer>© 2026 Hafeelu Rahman · Personal Portfolio</footer>
+
+<script>
+const menuButton = document.getElementById('menuButton');
+const navLinks = document.getElementById('navLinks');
+
+menuButton.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+});
+
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => navLinks.classList.remove('open'));
+});
+</script>
+</body>
+</html>
